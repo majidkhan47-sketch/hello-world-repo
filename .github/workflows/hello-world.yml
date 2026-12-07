@@ -1,6 +1,6 @@
 name: Hello World
 
-push: on
+on: push
 
 jobs:
   hello-job:
